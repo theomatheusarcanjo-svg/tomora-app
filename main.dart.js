@@ -30822,7 +30822,7 @@ if(g.length===0||B.b.gT(g).a>0){i=g.length===0?b:k.$2(0,B.b.gT(g).a)
 if(i.length!==0)j.push(new A.k_(null,i))}for(h=0;s=g.length,h<s;){r=g[h];++h
 s=h<s?g[h].a:null
 j.push(new A.k_(r.b,k.$2(r.a,s)))}return new A.k2(j)},
-bfr(a){return A.aPZ(a,A.bl("\\([^)]*[A-Za-z\xc0-\xfa]{3,}[^)]*\\)",!0,!1,!1),new A.aNi(),null)},
+bfr(a){return A.aPZ(a,A.bl("\\([^()]*[A-Za-z\xc0-\xfa]{3,}[^()]*\\)",!0,!1,!1),new A.aNi(),null)},
 aPq(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=null,d="^\\s*[eBGDAEbgda]\\s*[|:]",c={},b=$.b4T()
 b=A.em(a,b,"")
 b=A.em(b,"\xa0"," ")
